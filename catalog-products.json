@@ -140,7 +140,7 @@
       "en": "Wall name + 4 accessories",
       "es": "Nombre personalizado de pared + 4 accesorios"
     },
-    "price_cents": 3000,
+    "price_cents": 3599,
     "currency": "USD",
     "images": [
       "assets/catalog/uploads/wall-name-four-dzrzd4.jpg"
@@ -166,7 +166,6 @@
       "colors": [
         "blue",
         "dark-blue",
-        "pink",
         "dark-pink",
         "red",
         "rainbow",
@@ -244,7 +243,7 @@
     },
     "production_mode": "made_to_order",
     "compare_at_cents": 3800,
-    "discount_percent": 21
+    "discount_percent": 5
   },
   {
     "id": "initial-name",
