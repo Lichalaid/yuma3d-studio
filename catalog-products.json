@@ -6,7 +6,7 @@
       "en": "Wall name + 7 accessories",
       "es": "Nombre personalizado de pared + 7 accesorios"
     },
-    "price_cents": 3500,
+    "price_cents": 3999,
     "currency": "USD",
     "images": [
       "assets/catalog/uploads/wall-name-seven-cmbezq.jpg"
@@ -131,7 +131,7 @@
     },
     "production_mode": "made_to_order",
     "compare_at_cents": 4200,
-    "discount_percent": 17
+    "discount_percent": 5
   },
   {
     "id": "wall-name-four",
